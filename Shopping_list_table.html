@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Lists and Tables Practice</title>
+
+<style>
+
+body{
+font-family: Arial;
+background-color:#fafafa;
+}
+
+/* Heading colors */
+h2{
+color:#2c3e50;
+background-color:#d6eaf8;
+padding:6px;
+border-radius:5px;
+}
+
+p{
+    color: #e67e22;
+    padding: 6px;
+}
+/* Category colors */
+.groceries{
+color:#984a4a;
+font-weight:bold;
+}
+
+.vegetables{
+color:#2f8398;
+font-weight:bold;
+}
+
+.fruits{
+color:#572a88;
+font-weight:bold;
+}
+
+.dairy{
+color:#8e44ad;
+font-weight:bold;
+}
+
+.household{
+color:#34495e;
+font-weight:bold;
+}
+
+/* Ordered list title */
+.steps{
+color:#1f618d;
+font-weight:bold;
+}
+
+/* Table styling */
+table{
+border:2px solid black;
+border-collapse:collapse;
+width:70%;
+margin-bottom:30px;
+}
+
+/* Table header */
+th{
+background-color:#ad4ca3;
+color:white;
+padding:10px;
+}
+
+/* Table data */
+td{
+border:1px solid gray;
+padding:10px;
+text-align:center;
+}
+
+/* Striped rows */
+tr:nth-child(even){
+background-color:#371398;
+}
+
+/* Hover effect */
+tr:hover{
+background-color:#a8bb3e;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Unordered List – Shopping List</h2>
+
+<p>
+The following shopping list contains different categories of items
+commonly used in daily life. 
+The items are grouped into groceries,
+vegetables, fruits, dairy products and household items.
+</p>
+
+<ul>
+
+<li class="groceries">Groceries
+<ul>
+<li>Rice-5 kg</li>
+<li>Wheat Flour-2 kg</li>
+<li>Sugar-1 kg</li>
+<li>Salt-1 packet</li>
+<li>Cooking Oil-1 litre</li>
+</ul>
+</li>
+
+<li class="vegetables">Vegetables
+<ul>
+<li>Potato</li>
+<li>Onion</li>
+<li>Tomato</li>
+<li>Carrot</li>
+<li>Beans</li>
+</ul>
+</li>
+
+<li class="fruits">Fruits
+<ul>
+<li>Apple</li>
+<li>Banana</li>
+<li>Mango</li>
+<li>Orange</li>
+<li>Grapes</li>
+</ul>
+</li>
+
+<li class="dairy">Dairy Products
+<ul>
+<li>Milk</li>
+<li>Butter</li>
+<li>Cheese</li>
+<li>Curd</li>
+</ul>
+</li>
+
+<li class="household">Household Items
+<ul>
+<li>Detergent Powder</li>
+<li>Dish Wash Liquid</li>
+<li>Floor Cleaner</li>
+<li>Garbage Bags</li>
+</ul>
+</li>
+
+</ul>
+
+
+<h2 class="steps">Ordered List-Steps to Make Tea</h2>
+
+<ol>
+<li>Boil water in a pan.</li>
+<li>Add tea powder.</li>
+<li>Add milk and sugar.</li>
+<li>Boil for few minutes.</li>
+<li>Filter the tea.</li>
+<li>Serve hot.</li>
+</ol>
+
+
+<h2>Simple Table Example</h2>
+
+<table>
+
+<tr>
+<th>Student ID</th>
+<th>Name</th>
+<th>Course</th>
+</tr>
+
+<tr>
+<td>101</td>
+<td>Arun</td>
+<td>HTML</td>
+</tr>
+
+<tr>
+<td>102</td>
+<td>Divya</td>
+<td>CSS</td>
+</tr>
+
+<tr>
+<td>103</td>
+<td>Rahul</td>
+<td>JavaScript</td>
+</tr>
+
+</table>
+
+
+<h2>Table with Colspan and Rowspan</h2>
+
+<table>
+
+<tr>
+<th rowspan="2">Student Name</th>
+<th colspan="2">Marks</th>
+</tr>
+
+<tr>
+<th>Math</th>
+<th>Science</th>
+</tr>
+
+<tr>
+<td>Ravi</td>
+<td>85</td>
+<td>90</td>
+</tr>
+
+<tr>
+<td>Meena</td>
+<td>88</td>
+<td>92</td>
+</tr>
+
+</table>
+
+
+
+</body>
+</html>
